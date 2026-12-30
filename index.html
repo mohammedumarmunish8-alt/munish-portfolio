@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090f" />
+  <meta name="description" content="Mohammed Umar Munish — Information Science & Engineering student in Bengaluru working on web apps, machine learning, and ESP32 IoT." />
+  <title>Mohammed Umar Munish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="flow-orb orb-a"></div>
+    <div class="flow-orb orb-b"></div>
+  </div>
+  <div class="subtle-grid" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="hud-header" id="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-badge">M</span>
+      <span class="brand-text">munish<span>.dev</span></span>
+    </a>
+    <nav id="nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#work">Projects</a>
+      <a href="#skills">Stack</a>
+      <a href="#journey">Timeline</a>
+      <a href="#achievements">Awards</a>
+    </nav>
+    <a class="hud-cta" href="#contact">Contact <span>↗</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-inner reveal">
+        <div class="status-chip">
+          <span class="pulse-dot"></span>
+          Open for Software Developer internships · Bengaluru
+        </div>
+
+        <h1 class="hero-title interactive-name" id="interactiveName" aria-label="Mohammed Umar Munish.">
+          <span class="name-line">MOHAMMED</span>
+          <span class="name-line accent-line">UMAR MUNISH.</span>
+        </h1>
+
+        <div class="hero-sub">
+          <div class="role-badge">
+            <span class="role-prefix">Working on</span>
+            <span id="rotatingRole">Flask &amp; MySQL apps</span><i class="cursor">_</i>
+          </div>
+          <p class="hero-desc">
+            Information Science student at Presidency University. I build practical web tools, train traffic prediction models, and wire up ESP32 sensor setups.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See projects <span>↗</span></a>
+          <a class="btn btn-ghost" href="#research">Read paper summary <span>↓</span></a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-box reveal-item"><b>9+</b><span>Projects built</span></div>
+          <div class="stat-box reveal-item"><b>87%</b><span>Best model accuracy</span></div>
+          <div class="stat-box reveal-item"><b>ID 577</b><span>ICSEMI 2027 paper</span></div>
+          <div class="stat-box reveal-item"><b>7.2</b><span>B.Tech CGPA</span></div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <i class="scroll-line"></i>
+      </div>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="section-no">01 · About</span>
+        <span class="section-note">Short background</span>
+      </div>
+      <div class="about-grid">
+        <div class="glass-panel spec-panel reveal">
+          <div class="panel-header">
+            <div class="monogram-avatar" aria-hidden="true">M<span>.</span></div>
+            <div>
+              <div class="panel-tag">B.Tech ISE · 2028</div>
+              <div class="panel-sub">Presidency University, Bengaluru</div>
+            </div>
+          </div>
+          <div class="spec-row"><span>Internship</span><b>Vitvara Technologies, Mangaluru</b></div>
+          <div class="spec-row"><span>Main stack</span><b>Python, Flask, MySQL, HTML/CSS</b></div>
+          <div class="spec-row"><span>Also building</span><b>ML pipelines &amp; ESP32 IoT</b></div>
+          <div class="spec-row"><span>Languages</span><b>English, Kannada</b></div>
+        </div>
+        <div class="about-copy reveal">
+          <h2>I like building things people can <em>actually use.</em></h2>
+          <p>
+            I'm Mohammed Umar Munish, currently pursuing Information Science and Engineering in Bengaluru. Most of my time goes into backend-connected web apps, small machine learning experiments, and hardware mini-projects around the ESP32.
+          </p>
+          <p>
+            During my internship at Vitvara Technologies in Mangaluru, I built three full-stack apps from scratch—a university portal, an inventory tracker, and an online quiz platform—handling frontend templates, Flask routes, and MySQL queries myself.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- RESEARCH -->
+    <section class="section" id="research">
+      <div class="section-head reveal">
+        <span class="section-no">02 · Research</span>
+        <span class="section-note">ICSEMI 2027 · Submitted</span>
+      </div>
+      <article class="research-panel reveal">
+        <div class="research-meta">
+          <span class="meta-chip chip-cyan">Paper ID 577</span>
+          <span class="meta-chip chip-violet">ICSEMI 2027</span>
+          <span class="meta-chip">AI, ML &amp; Data Science for Smart Systems</span>
+        </div>
+        <h3>An Adaptive Machine Learning Framework for Multi-Level Urban Traffic Congestion Prediction in Smart Cities</h3>
+        <p>
+          This paper looks at classifying urban traffic congestion into Low, Medium, and High levels using vehicle count, traffic volume, speed, and accident reports. I compared Logistic Regression, Support Vector Machine (SVM), and Random Forest—Logistic Regression hit 87% accuracy in our evaluation.
+        </p>
+        <div class="research-footer">
+          <div class="tags">
+            <span>Python</span>
+            <span>Logistic Regression</span>
+            <span>SVM</span>
+            <span>Random Forest</span>
+          </div>
+          <div class="accuracy-readout">
+            <b>87%</b>
+            <span>Logistic Regression</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- PROJECTS -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <span class="section-no">03 · Projects</span>
+        <span class="section-note">Web, IoT &amp; ML</span>
+      </div>
+      <div class="section-intro reveal">
+        <h2>Selected <em>work.</em></h2>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="iot">IoT</button>
+          <button class="filter-btn" data-filter="ml-qa">ML &amp; QA</button>
+        </div>
+      </div>
+
+      <div class="bento-grid" id="projectGrid">
+        <article class="project-card span-2 reveal-item" data-category="web">
+          <div class="card-top">
+            <span class="cat-cyan">01 · Accessibility</span>
+            <span class="card-year">2026 — Ongoing</span>
+          </div>
+          <h3>Sahaaya</h3>
+          <p>An accessibility-focused web platform collecting useful resources, para-sports details, and accessible discovery tools in one place.</p>
+          <div class="tags"><span>Vite</span><span>React</span><span>Supabase</span><span>Accessibility</span></div>
+          <a class="card-link" href="https://github.com/mohammedumarmunish8-alt/Sahaaya" target="_blank" rel="noreferrer">View source ↗</a>
+          <span class="wm" aria-hidden="true">01</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="web">
+          <div class="card-top">
+            <span class="cat-cyan">02 · EdTech</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>Spark STEM Education Platform</h3>
+          <p>Offline-capable, multilingual virtual science lab aligned with NCERT and Karnataka State Board (KSEAB) curricula for Classes 1–12, with dual teacher-student login and real-time quizzes.</p>
+          <div class="tags"><span>Web App</span><span>Offline</span><span>Multilingual</span><span>NCERT / KSEAB</span></div>
+          <div class="card-links">
+            <a class="card-link" href="https://shyamthethor.github.io/spark-lab/" target="_blank" rel="noreferrer">Live demo ↗</a>
+            <a class="card-link card-link-alt" href="https://github.com/ShyamTheThor/Spark" target="_blank" rel="noreferrer">Source ↗</a>
+          </div>
+          <span class="wm" aria-hidden="true">02</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="ml-qa">
+          <div class="card-top">
+            <span class="cat-violet">03 · Machine Learning</span>
+            <span class="card-year">ICSEMI 2027</span>
+          </div>
+          <h3>Urban Traffic Congestion ML</h3>
+          <p>Low/Medium/High congestion classifier benchmarking Logistic Regression (87%), SVM, and Random Forest on city traffic data.</p>
+          <div class="tags"><span>Python</span><span>SVM</span><span>Random Forest</span></div>
+          <a class="card-link" href="#research">Read summary ↓</a>
+          <span class="wm" aria-hidden="true">87%</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="ml-qa">
+          <div class="card-top">
+            <span class="cat-rose">04 · Testing</span>
+            <span class="card-year">2026</span>
+          </div>
+          <h3>CarePoint Hospital Testing</h3>
+          <p>Automated Selenium WebDriver and JUnit 5 test suite covering core hospital management workflows.</p>
+          <div class="tags"><span>Selenium</span><span>Java</span><span>JUnit 5</span></div>
+          <a class="card-link" href="https://github.com/mumunish05/HospitalManagementTesting" target="_blank" rel="noreferrer">View source ↗</a>
+          <span class="wm" aria-hidden="true">QA</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="web">
+          <div class="card-top">
+            <span class="cat-cyan">05 · Internship</span>
+            <span class="card-year">Vitvara 2026</span>
+          </div>
+          <h3>University Management Website</h3>
+          <p>Full-stack portal with user registration, login, role records, and Flask–MySQL CRUD operations.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Flask</span><span>MySQL</span></div>
+          <a class="card-link" href="https://github.com/mohammadumarmunish8-alt/INTERNSHIPProject_2026" target="_blank" rel="noreferrer">View repo ↗</a>
+          <span class="wm" aria-hidden="true">U</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="web">
+          <div class="card-top">
+            <span class="cat-cyan">06 · Internship</span>
+            <span class="card-year">Vitvara 2026</span>
+          </div>
+          <h3>Inventory Management System</h3>
+          <p>Product CRUD, search, category filters, stock tracking, and image uploads backed by MySQL.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Flask</span><span>MySQL</span></div>
+          <a class="card-link" href="https://github.com/mohammadumarmunish8-alt/INTERNSHIPProject_2026" target="_blank" rel="noreferrer">View repo ↗</a>
+          <span class="wm" aria-hidden="true">▦</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="web">
+          <div class="card-top">
+            <span class="cat-cyan">07 · Internship</span>
+            <span class="card-year">Vitvara 2026</span>
+          </div>
+          <h3>Online Quiz System</h3>
+          <p>Teacher and student modules with quiz creation, attempts, and automatic score grading.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>Flask</span><span>MySQL</span></div>
+          <a class="card-link" href="https://github.com/mohammadumarmunish8-alt/INTERNSHIPProject_2026" target="_blank" rel="noreferrer">View repo ↗</a>
+          <span class="wm" aria-hidden="true">?</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="iot">
+          <div class="card-top">
+            <span class="cat-violet">08 · IoT</span>
+            <span class="card-year">Hardware</span>
+          </div>
+          <h3>Smart Irrigation &amp; Fertilization</h3>
+          <p>ESP32 setup pairing soil moisture readings, relay pump control, and Open-Meteo rain forecasts.</p>
+          <div class="tags"><span>ESP32</span><span>Blynk</span><span>ThingSpeak</span><span>Open-Meteo</span></div>
+          <span class="wm" aria-hidden="true">≈</span>
+        </article>
+
+        <article class="project-card reveal-item" data-category="iot">
+          <div class="card-top">
+            <span class="cat-rose">09 · IoT</span>
+            <span class="card-year">Hardware</span>
+          </div>
+          <h3>Smart Office IoT</h3>
+          <p>Occupancy-driven lighting and fan automation using PIR, DHT22, OLED readout, and INA219 power monitoring.</p>
+          <div class="tags"><span>ESP32</span><span>DHT22</span><span>PIR</span><span>INA219</span></div>
+          <span class="wm" aria-hidden="true">⌁</span>
+        </article>
+      </div>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- TOOLKIT -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="section-no">04 · Stack</span>
+        <span class="section-note">Tools I use</span>
+      </div>
+      <div class="section-intro reveal">
+        <h2>Core <em>toolkit.</em></h2>
+      </div>
+      <div class="toolkit-grid">
+        <div class="tool-card reveal-item">
+          <span class="tool-label cat-cyan">01 · Languages</span>
+          <h3>Foundations</h3>
+          <p>Writing readable logic across web backends, coursework, and microcontroller code.</p>
+          <div class="tags"><span>Python</span><span>C</span><span>Java</span><span>JavaScript</span><span>Debugging</span></div>
+        </div>
+        <div class="tool-card reveal-item">
+          <span class="tool-label cat-violet">02 · Web &amp; Data</span>
+          <h3>Full-Stack</h3>
+          <p>Responsive layouts wired to relational databases and lightweight cloud services.</p>
+          <div class="tags"><span>HTML5</span><span>CSS3</span><span>Flexbox</span><span>Flask</span><span>Vite</span><span>MySQL</span><span>Supabase</span><span>Firebase</span></div>
+        </div>
+        <div class="tool-card reveal-item">
+          <span class="tool-label cat-rose">03 · IoT, ML &amp; QA</span>
+          <h3>Systems &amp; Testing</h3>
+          <p>Live sensor logging, classification models, and automated browser checks.</p>
+          <div class="tags"><span>ESP32</span><span>Blynk</span><span>ThingSpeak</span><span>Machine Learning</span><span>Selenium</span><span>JUnit 5</span><span>GitHub</span><span>VS Code</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="section-head reveal">
+        <span class="section-no">05 · Timeline</span>
+        <span class="section-note">Education &amp; experience</span>
+      </div>
+      <div class="section-intro reveal">
+        <h2>2022 to <em>2028.</em></h2>
+      </div>
+      <div class="timeline-flow">
+        <div class="timeline-rail" aria-hidden="true"><div class="timeline-rail-fill" id="timelineFill"></div></div>
+        <div class="timeline-grid">
+          <article class="t-card reveal-item">
+            <span class="t-year">2022</span>
+            <h3>SSLC (10th)</h3>
+            <p>Darul Izza English Medium School, Koudel, Bantwal · 66.08%</p>
+            <span class="t-tag">Completed</span>
+          </article>
+          <article class="t-card reveal-item">
+            <span class="t-year">2024</span>
+            <h3>Pre-University (PU)</h3>
+            <p>Prestige Pre-University College, Mangalore · 67.77%</p>
+            <span class="t-tag">Completed</span>
+          </article>
+          <article class="t-card t-rose reveal-item">
+            <span class="t-year">2026</span>
+            <h3>Web Development Intern</h3>
+            <p>Vitvara Technologies, Mangaluru · Built 3 Flask &amp; MySQL apps.</p>
+            <span class="t-tag">Internship</span>
+          </article>
+          <article class="t-card t-violet reveal-item">
+            <span class="t-year">2027</span>
+            <h3>ICSEMI Paper ID 577</h3>
+            <p>Submitted ML paper on urban traffic congestion prediction.</p>
+            <span class="t-tag">Research</span>
+          </article>
+          <article class="t-card t-cyan reveal-item">
+            <span class="t-year">2028</span>
+            <h3>B.Tech — ISE</h3>
+            <p>Presidency University, Bengaluru · 7.2 CGPA (expected)</p>
+            <span class="t-tag">In progress</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="awards section" id="achievements">
+      <div class="section-head reveal"><span class="section-no">06 · Awards &amp; recognition</span><span class="section-note">Milestones worth sharing</span></div>
+      <div class="section-intro reveal">
+        <h2>Earned with <em>effort.</em></h2>
+        <p class="intro-side">Competition achievements at district, state and national levels.</p>
+      </div>
+      <div class="award-grid">
+        <article class="award-card reveal-item"><span class="award-rank">01 / FIRST PLACE</span><h3>AI Prompting Competition</h3><p>Campus Boys Junior · state-level competition, SSF Karnataka Sahityotsav 2026.</p><span class="award-grade">STATE-LEVEL</span></article>
+        <article class="award-card reveal-item"><span class="award-rank">02 / SECOND PLACE</span><h3>Project Submission Competition</h3><p>Campus General · State-level participation at SSF Karnataka Sahityotsav 2026.</p><span class="award-grade">STATE-LEVEL</span></article>
+        <article class="award-card reveal-item"><span class="award-rank">03 / NATIONAL LEVEL</span><h3>AI Prompting Competition</h3><p>Represented at the national-level competition in Chennai after securing 1st place at the state level.</p><span class="award-grade">NATIONAL PARTICIPANT</span></article>
+      </div>
+    </section>
+
+    <div class="flow-divider" aria-hidden="true"></div>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="section-head reveal">
+        <span class="section-no">07 · Contact</span>
+        <span class="section-note">Say hello</span>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-left reveal">
+          <h2>Let's talk <em>opportunities.</em></h2>
+          <p class="contact-desc">Open to Software Developer internships, collaborations, and chats about web dev, ML, or IoT.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:mohammadumarmunish8@gmail.com">Email me <span>↗</span></a>
+            <button class="btn btn-ghost" id="copyEmailBtn" type="button" data-email="mohammadumarmunish8@gmail.com">Copy email <span id="copyEmailIcon">⧉</span></button>
+          </div>
+          <form class="say-hi-form" id="sayHiForm">
+            <div class="form-row">
+              <input type="text" id="visitorName" placeholder="Your name" required />
+              <input type="text" id="visitorOrg" placeholder="Company / college (optional)" />
+            </div>
+            <textarea id="visitorMsg" rows="3" placeholder="Write a quick note..." required></textarea>
+            <button type="submit" class="btn btn-primary">Open email draft <span>↗</span></button>
+          </form>
+        </div>
+        <div class="contact-visual reveal">
+          <canvas id="networkCanvas" class="network-canvas" aria-label="Interactive node graph"></canvas>
+          <span class="network-caption">Connected nodes · Interactive</span>
+        </div>
+      </div>
+
+      <div class="footer-wordmark interactive-wordmark" id="footerWordmark" aria-hidden="true">MUNISH.</div>
+      <footer class="contact-footer">
+        <div class="footer-links">
+          <a href="https://github.com/mohammadumarmunish8-alt/INTERNSHIPProject_2026" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/mohammad-umar-munish-070438323" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:mohammadumarmunish8@gmail.com">mohammadumarmunish8@gmail.com</a>
+        </div>
+        <p>© 2026 Mohammed Umar Munish</p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
